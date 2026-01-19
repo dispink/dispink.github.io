@@ -9,10 +9,10 @@ author_profile: true
  Since 2025, Core-to-Core Program, Japan Society for the Promotion of Science ([WarmCCR](https://sites.google.com/view/kochi-jsps-core2core/english?authuser=0))
 
 - The Japan Sea paleoceanography and paleoclimatology during the Miocene <br>
- Since 2024, Repository Core Re-Discovery Program, Japan Drilling Earth Science Consortium and Kochi Core Center ([ReC-002](https://j-desc.org/en/record/adopted-record-proposals/))
+ Since 2024, Repository Core Re-Discovery Program, Japan Drilling Earth Science Consortium and Kochi Core Center ([ReC23-03](https://j-desc.org/en/record/adopted-record-proposals/))
 
 - Tracing intermediate water current changes and sea ice expansion in the Indian Ocean<br>
- Since 2023, Repository Core Re-Discovery Program, Japan Drilling Earth Science Consortium and Kochi Core Center ([ReC-001](https://j-desc.org/en/record/adopted-record-proposals/))
+ Since 2023, Repository Core Re-Discovery Program, Japan Drilling Earth Science Consortium and Kochi Core Center ([ReC23-01](https://j-desc.org/en/record/adopted-record-proposals/))
 
 - Systematic and comprehensive land database of nation: development and repository<br>
 2022-2025, National Science & Technology Council Taiwan (NSTC-111-2119-M-002-018)
