@@ -5,6 +5,10 @@ permalink: /publications/
 author_profile: true
 ---
 
+- Enhancing the power of XRF core-scanning technique with machine learning. Past Global Changes Magazine. 2025.<br>
+__An-Sheng Lee__, Sofia Ya Hsuan Liou<br>
+[[Paper]](https://doi.org/10.22498/pages.33.2.70)
+
 - Cross‐Project Deep‐Sea Sediment Geochemistry From XRF Spectra: A Self‐Supervised Foundation Model (MAX). JGR: Machine Learning and Computation. 2025.<br>
 __An-Sheng Lee__, Yu-Wen Pao, Hsuan-Tien Lin, Sofia Ya Hsuan Liou<br>
 [[Paper]](https://doi.org/10.1029/2025JH000754)
